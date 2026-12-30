@@ -153,9 +153,11 @@ documind-ai/
 
 ## Installation
 
-git clone https://github.com/thesrisaga/documind-ai.git
-cd documind-ai
+```bash
+git clone https://github.com/thepavanseven/DocuMind-AI.git
+cd DocuMind-AI
 pip install -r requirements.txt
+```
 
 ## Environment Configuration
 
